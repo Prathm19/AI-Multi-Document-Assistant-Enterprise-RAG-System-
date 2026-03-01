@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Vector DB & Data
+vector_db/
+data/raw_docs/
+
+# IDE
+.vscode/
+.idea/
